@@ -13,7 +13,7 @@ The solution has the following de-identification rules:
     - Default range is a maximum change of 3 years, but the range can be adjusted to match your specific needs.
 - `Record Creation Date` - Hide when a record was created while keeping a semi-realistic distribution of data (no records are too old or too new to no longer reflect reality)
     - Supplied date is adjusted to a random day between now and a set time in the past.
-    - Default range is between now and the past 10 years, but the range can be adjusted to match your specific needs.
+    - Default range is between now and the past January 1st 2015, but the range can be adjusted to match your specific needs.
 - `Email Address` - Hide an email address with a random email that belongs to a single domain. Ensuring that the de-identified email address will not go back to the original.
     - It is recommended that the domain all emails are created against belong to an domain that you own (EX: randomString@yourcompany.com), to help ensure that no emails are sent to an email address that happens to match what we generated.
 - `Identifier Column` - For instances where an identifier that can be tracked back to a single person. Should the production identifier be exposed, the identifier can't be used to find the de-identified data that belongs to the same person and potentially expose harder to obfuscate data (likes notes or email content).
