@@ -26,6 +26,3 @@ The solution has the following de-identification rules:
 - `Phone Number` - Hide a phone number by randomly generating a new one.
     - All phone numbers will be generated with a ###-555-### format to ensure the number can't be used to accidentally call/message a live number.
         - The functions support using multiple phone number formats to support how the data is typically stored in your system.
-- `Static Text Field Replacement` - A set of functions to apply a single static string to larger text fields without having to go though and identify, parse and replace identifiable/sensitive information.
-    - EX: "Large Text/Notes Field"
-    - Optionally a prefix and suffix can be added to the generated value to help prevent the data from being identical everywhere. For instances like where a comment text is moved into a separate table, where the text has a unique constraint/index.
